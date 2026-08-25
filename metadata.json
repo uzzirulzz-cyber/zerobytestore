@@ -1,0 +1,6 @@
+{
+  "name": "Zerobyte Store",
+  "description": "Premium Projectors and Electronics E-Commerce Store with Admin Dashboard, PKR pricing, and WhatsApp Ordering",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
